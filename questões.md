@@ -23,7 +23,7 @@ primos entre `1` e `max`.
 
 Use a função `eh_primo` do exercício anterior sem alterá-la.
 
-#Respostas em código (fiz junto)
+# Respostas em código (fiz junto)
 
 ```c
 #include <stdio.h>
