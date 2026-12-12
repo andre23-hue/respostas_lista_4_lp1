@@ -66,5 +66,5 @@ void main (void) {
 		scanf("%d",&n);
 		todos_primos(n);
 	}
-```
 }
+```
